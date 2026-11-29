@@ -1,4 +1,11 @@
 {
-  "badges": {},
+  "badges": {
+    "dev": {
+      "name": "Dev",
+      "description": "",
+      "image": "https://raw.githubusercontent.com/cataphatisme/catap-badges/main/images/dev.webp",
+      "rarity": 4
+    }
+  },
   "users": {}
 }
